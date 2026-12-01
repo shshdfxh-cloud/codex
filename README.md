@@ -34,7 +34,7 @@ This workspace now contains a native Android prototype built with Kotlin and Jet
 
 1. Install Android Studio if you do not have it yet.
 2. Open Android Studio and choose `Open`.
-3. Select this folder: `C:\Users\xbw\Desktop\Codex`.
+3. Select this folder: `D:\Codex\shijian app`.
 4. Wait for Gradle sync. If Android Studio asks to install Android SDK components, click `Install` or `OK`.
 5. Create an emulator from `Device Manager` if you do not have one already.
 6. Click the green Run button to install and start the app.
